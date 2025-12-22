@@ -149,6 +149,13 @@ Focused on building **practical, business-driven analytics projects**.
 
 📌 *Open to entry-level / associate Data Analyst roles*
 
+📬 Contact
+
+Swetha Avadanam
+📧 Email: sriswetha1996@gmail.com
+🔗 LinkedIn: https://www.linkedin.com/in/swetha-avadanam-3944031b4/
+🐙 GitHub: https://github.com/Swetha1405
+
 ---
 
 ⭐ If you’re a recruiter or hiring manager, feel free to explore individual project repositories for detailed analysis and SQL implementations.
